@@ -79,7 +79,15 @@ LIBS = [
         "rust": True,
         "row": 1,
         "col": 1,
-        "desc": "Spanish morphology: lemmas, POS and UD features",
+        "desc": "Morphological analyzer: lemmas, POS and UD features",
+    },
+    {
+        "id": "enmorph",
+        "name": "enMorph",
+        "planned": True,
+        "row": 1,
+        "col": 2,
+        "desc": "Morphological analyzer: lemmas, POS and UD features",
     },
     {
         "id": "rusyntax",
@@ -103,7 +111,15 @@ LIBS = [
         "rust": True,
         "row": 2,
         "col": 1,
-        "desc": "Spanish dependency parser: UD heads and relations on top of esMorph",
+        "desc": "Dependency parser: UD heads and relations on top of esMorph",
+    },
+    {
+        "id": "ensyntax",
+        "name": "enSyntax",
+        "planned": True,
+        "row": 2,
+        "col": 2,
+        "desc": "Dependency parser: UD heads and relations on top of enMorph",
     },
     {
         "id": "anyts",
@@ -137,7 +153,7 @@ LIBS = [
         "row": 3,
         "sub": 1,
         "col": 1,
-        "desc": "Readability, diversity, cohesion, metre and rhyme metrics",
+        "desc": "Readability, diversity, cohesion, style and verse metrics",
     },
     {
         "id": "ents",
@@ -146,25 +162,43 @@ LIBS = [
         "row": 3,
         "sub": 1,
         "col": 2,
-        "desc": "English text statistics on the anyTS core",
+        "desc": "Readability, diversity, cohesion, style and verse metrics",
     },
     {
-        "id": "mcp",
+        "id": "ruts-mcp",
         "name": "ruTS-mcp",
         "repo": "ruTS-mcp",
         "pypi": "ruts-mcp",
         "logo": "ruts-mcp.svg",
         "logo_h": 34,
-        "row": 4,
+        "row": 3,
+        "sub": 2,
         "col": 0,
         "desc": "MCP server: ruTS statistics as tools for LLM agents",
+    },
+    {
+        "id": "ests-mcp",
+        "name": "esTS-mcp",
+        "planned": True,
+        "row": 3,
+        "sub": 2,
+        "col": 1,
+        "desc": "MCP server: esTS statistics as tools for LLM agents",
+    },
+    {
+        "id": "ents-mcp",
+        "name": "enTS-mcp",
+        "planned": True,
+        "row": 3,
+        "sub": 2,
+        "col": 2,
+        "desc": "MCP server: enTS statistics as tools for LLM agents",
     },
     {
         "id": "adapt",
         "name": "ruTS-adapt",
         "repo": "ruTS-adapt",
         "row": 4,
-        "sub": 1,
         "col": 0,
         "desc": "Adapts Russian text to a reader's level with LangGraph and ruTS",
     },
@@ -174,22 +208,27 @@ STAGES = [
     ("Segmentation", "tokens and sentences"),
     ("Morphology", "lemmas, POS, features"),
     ("Syntax", "dependency trees"),
-    ("Statistics", "readability, diversity, cohesion, style"),
-    ("Applications", "LLM agents, text adaptation"),
+    ("Statistics", "readability, diversity, cohesion, style; MCP servers"),
+    ("Applications", "text adaptation with LLMs"),
 ]
 
 # (from, to, column of the arrow)
 FLOW = [
     ("anyseg", "rumorph", 0),
     ("anyseg", "esmorph", 1),
-    ("anyseg", "anyts", 2),
+    ("anyseg", "enmorph", 2),
     ("rumorph", "rusyntax", 0),
     ("esmorph", "essyntax", 1),
+    ("enmorph", "ensyntax", 2),
     ("rusyntax", "anyts", 0),
     ("essyntax", "anyts", 1),
+    ("ensyntax", "anyts", 2),
     ("anyts", "ruts", 0),
     ("anyts", "ests", 1),
     ("anyts", "ents", 2),
+    ("ruts", "ruts-mcp", 0),
+    ("ests", "ests-mcp", 1),
+    ("ents", "ents-mcp", 2),
 ]
 
 W = 1000
@@ -300,13 +339,7 @@ def card(lib, x, y, w, h, ver, logo):
     for i, line in enumerate(lines):
         out.append(f'<text x="{x + 16}" y="{base + i * 16}" font-size="12.5" fill="{C["text"]}">{esc(line)}</text>')
     foot = y + h - 12
-    if planned:
-        if lib.get("replaces"):
-            out.append(
-                f'<text x="{x + 16}" y="{foot}" font-size="11.5" font-style="italic" fill="{C["muted"]}">'
-                f"replaces {esc(lib['replaces'])}</text>"
-            )
-    else:
+    if not planned:
         out.append(
             f'<path transform="translate({x + 16} {foot - 10}) scale(0.75)" d="{GITHUB_MARK}" fill="{C["muted"]}"/>'
             f'<text x="{x + 32}" y="{foot}" font-size="11.5" fill="{C["link"]}">SergeyShk/{esc(lib["repo"])}</text>'
@@ -376,14 +409,6 @@ def render(versions, logos):
     for src, dst, col in FLOW:
         cx = X0 + col * (COL_W + GAP) + COL_W / 2
         out.append(arrow(cx, boxes[src][1] + boxes[src][3] + 2, cx, boxes[dst][1] - 2, src in planned or dst in planned))
-    # ruTS feeds both applications through the left margin
-    rx, ry, _, rh = boxes["ruts"]
-    for app in ("mcp", "adapt"):
-        _, ay, _, ah = boxes[app]
-        out.append(
-            f'<path d="M{rx - 1} {ry + rh / 2} H{rx - 9} V{ay + ah / 2} H{rx - 2}" stroke="{C["arrow"]}" '
-            f'stroke-width="1.5" fill="none" marker-end="url(#ah)"/>'
-        )
     for lib in LIBS:
         out.append(card(lib, *boxes[lib["id"]], versions.get(lib["id"]), logos.get(lib["id"])))
     ly = bottom + 40
@@ -392,11 +417,11 @@ def render(versions, logos):
         f'<text x="58" y="{ly}" font-size="12" fill="{C["muted"]}">released: version and repository</text>'
         f'<rect x="276" y="{ly - 12}" width="26" height="16" rx="4" fill="none" stroke="{C["planned"]}" '
         f'stroke-dasharray="4 3"/>'
-        f'<text x="310" y="{ly}" font-size="12" fill="{C["muted"]}">planned: what it will replace</text>'
+        f'<text x="310" y="{ly}" font-size="12" fill="{C["muted"]}">planned</text>'
     )
-    svg, _ = pill("Rust", 560, ly - 14, C["rust_bg"], C["rust_fg"])
+    svg, _ = pill("Rust", 440, ly - 14, C["rust_bg"], C["rust_fg"])
     out.append(svg)
-    out.append(f'<text x="568" y="{ly}" font-size="12" fill="{C["muted"]}">Rust core with Python API</text>')
+    out.append(f'<text x="448" y="{ly}" font-size="12" fill="{C["muted"]}">Rust core with Python API</text>')
     out.append("</svg>\n")
     return "\n".join(out)
 
