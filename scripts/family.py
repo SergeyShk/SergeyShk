@@ -226,9 +226,13 @@ FLOW = [
     ("anyts", "ruts", 0),
     ("anyts", "ests", 1),
     ("anyts", "ents", 2),
-    ("ruts", "ruts-mcp", 0),
-    ("ests", "ests-mcp", 1),
-    ("ents", "ents-mcp", 2),
+]
+
+# (extension, the library it extends, column): a UML generalization arrow up to the library
+EXTENDS = [
+    ("ruts-mcp", "ruts", 0),
+    ("ests-mcp", "ests", 1),
+    ("ents-mcp", "ents", 2),
 ]
 
 W = 1000
@@ -354,7 +358,7 @@ def layout():
         members = [lib for lib in LIBS if lib["row"] == row]
         ids = {lib["id"] for lib in members}
         # stacked boxes linked by arrows need room for them
-        gap = ARROW_GAP if any(src in ids and dst in ids for src, dst, _ in FLOW) else SUB_GAP
+        gap = ARROW_GAP if any(src in ids and dst in ids for src, dst, _ in FLOW + EXTENDS) else SUB_GAP
         top = y
         for sub in sorted({lib.get("sub", 0) for lib in members}):
             subs = [lib for lib in members if lib.get("sub", 0) == sub]
@@ -369,11 +373,11 @@ def layout():
     return boxes, stages, y - ROW_GAP
 
 
-def arrow(x1, y1, x2, y2, dashed):
+def arrow(x1, y1, x2, y2, dashed, marker="ah"):
     dash = ' stroke-dasharray="5 4"' if dashed else ""
     return (
         f'<path d="M{x1:.1f} {y1:.1f} L{x2:.1f} {y2:.1f}" stroke="{C["arrow"]}" stroke-width="1.5" '
-        f'fill="none" marker-end="url(#ah)"{dash}/>'
+        f'fill="none" marker-end="url(#{marker})"{dash}/>'
     )
 
 
@@ -385,7 +389,10 @@ def render(versions, logos):
         f'font-family="{FONT}" role="img" aria-label="Text processing family: from segmentation to statistics">',
         "<title>Text processing family</title>",
         f'<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" '
-        f'orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="{C["arrow"]}"/></marker></defs>',
+        f'orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="{C["arrow"]}"/></marker>'
+        f'<marker id="ext" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" '
+        f'orient="auto-start-reverse"><path d="M1 1L11 6L1 11z" fill="{C["bg"]}" stroke="{C["arrow"]}" '
+        f'stroke-width="1.2" stroke-linejoin="round"/></marker></defs>',
         f'<rect width="{W}" height="{height}" fill="{C["bg"]}"/>',
     ]
     for col, name in enumerate(["Russian", "Spanish", "English"]):
@@ -409,6 +416,14 @@ def render(versions, logos):
     for src, dst, col in FLOW:
         cx = X0 + col * (COL_W + GAP) + COL_W / 2
         out.append(arrow(cx, boxes[src][1] + boxes[src][3] + 2, cx, boxes[dst][1] - 2, src in planned or dst in planned))
+    for ext, base, col in EXTENDS:
+        cx = X0 + col * (COL_W + GAP) + COL_W / 2
+        y1, y2 = boxes[ext][1] - 2, boxes[base][1] + boxes[base][3] + 2
+        out.append(arrow(cx, y1, cx, y2, ext in planned or base in planned, "ext"))
+        out.append(
+            f'<text x="{cx + 12}" y="{(y1 + y2) / 2 + 4:.1f}" font-size="11" font-style="italic" '
+            f'fill="{C["muted"]}">extends</text>'
+        )
     for lib in LIBS:
         out.append(card(lib, *boxes[lib["id"]], versions.get(lib["id"]), logos.get(lib["id"])))
     ly = bottom + 40

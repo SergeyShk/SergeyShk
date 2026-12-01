@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1012" viewBox="0 0 1000 1012" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" role="img" aria-label="Text processing family: from segmentation to statistics">
 <title>Text processing family</title>
-<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8c959f"/></marker></defs>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8c959f"/></marker><marker id="ext" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L11 6L1 11z" fill="#ffffff" stroke="#8c959f" stroke-width="1.2" stroke-linejoin="round"/></marker></defs>
 <rect width="1000" height="1012" fill="#ffffff"/>
 <text x="306.0" y="30" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#59636e" text-anchor="middle">RUSSIAN</text>
 <text x="578.0" y="30" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#59636e" text-anchor="middle">SPANISH</text>
@@ -37,9 +37,12 @@
 <path d="M306.0 530.0 L306.0 556.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
 <path d="M578.0 530.0 L578.0 556.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
 <path d="M850.0 530.0 L850.0 556.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)" stroke-dasharray="5 4"/>
-<path d="M306.0 664.0 L306.0 690.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
-<path d="M578.0 664.0 L578.0 690.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)" stroke-dasharray="5 4"/>
-<path d="M850.0 664.0 L850.0 690.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)" stroke-dasharray="5 4"/>
+<path d="M306.0 690.0 L306.0 664.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ext)"/>
+<text x="318.0" y="681.0" font-size="11" font-style="italic" fill="#59636e">extends</text>
+<path d="M578.0 690.0 L578.0 664.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ext)" stroke-dasharray="5 4"/>
+<text x="590.0" y="681.0" font-size="11" font-style="italic" fill="#59636e">extends</text>
+<path d="M850.0 690.0 L850.0 664.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ext)" stroke-dasharray="5 4"/>
+<text x="862.0" y="681.0" font-size="11" font-style="italic" fill="#59636e">extends</text>
 <rect x="178" y="44" width="800" height="84" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
 <svg x="194" y="56" width="85.5" height="26" viewBox="0 -100 3553 1080">
   
