@@ -420,10 +420,6 @@ def render(versions, logos):
         cx = X0 + col * (COL_W + GAP) + COL_W / 2
         y1, y2 = boxes[ext][1] - 2, boxes[base][1] + boxes[base][3] + 2
         out.append(arrow(cx, y1, cx, y2, ext in planned or base in planned, "ext"))
-        out.append(
-            f'<text x="{cx + 12}" y="{(y1 + y2) / 2 + 4:.1f}" font-size="11" font-style="italic" '
-            f'fill="{C["muted"]}">extends</text>'
-        )
     for lib in LIBS:
         out.append(card(lib, *boxes[lib["id"]], versions.get(lib["id"]), logos.get(lib["id"])))
     ly = bottom + 40
