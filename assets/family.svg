@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="996" viewBox="0 0 1000 996" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" role="img" aria-label="Text processing family: from segmentation to statistics">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1012" viewBox="0 0 1000 1012" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" role="img" aria-label="Text processing family: from segmentation to statistics">
 <title>Text processing family</title>
-<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8c959f"/></marker></defs>
-<rect width="1000" height="996" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8c959f"/></marker><marker id="ext" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1L11 6L1 11z" fill="#ffffff" stroke="#8c959f" stroke-width="1.2" stroke-linejoin="round"/></marker></defs>
+<rect width="1000" height="1012" fill="#ffffff"/>
 <text x="306.0" y="30" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#59636e" text-anchor="middle">RUSSIAN</text>
 <text x="578.0" y="30" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#59636e" text-anchor="middle">SPANISH</text>
 <text x="850.0" y="30" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#59636e" text-anchor="middle">ENGLISH</text>
-<path d="M30 54 V916" stroke="#8c959f" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M30 54 V932" stroke="#8c959f" stroke-width="1.5" marker-end="url(#ah)"/>
 <circle cx="30" cy="86.0" r="5" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
 <text x="46" y="81.0" font-size="14" font-weight="700" fill="#1f2328">Segmentation</text>
 <text x="46" y="98.0" font-size="11.5" fill="#59636e">tokens and sentences</text>
@@ -16,27 +16,30 @@
 <circle cx="30" cy="356.0" r="5" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
 <text x="46" y="351.0" font-size="14" font-weight="700" fill="#1f2328">Syntax</text>
 <text x="46" y="368.0" font-size="11.5" fill="#59636e">dependency trees</text>
-<circle cx="30" cy="553.0" r="5" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
-<text x="46" y="534.0" font-size="14" font-weight="700" fill="#1f2328">Statistics</text>
-<text x="46" y="551.0" font-size="11.5" fill="#59636e">readability,</text>
-<text x="46" y="565.0" font-size="11.5" fill="#59636e">diversity, cohesion,</text>
-<text x="46" y="579.0" font-size="11.5" fill="#59636e">style</text>
-<circle cx="30" cy="809.0" r="5" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
-<text x="46" y="797.0" font-size="14" font-weight="700" fill="#1f2328">Applications</text>
-<text x="46" y="814.0" font-size="11.5" fill="#59636e">LLM agents, text</text>
-<text x="46" y="828.0" font-size="11.5" fill="#59636e">adaptation</text>
+<circle cx="30" cy="620.0" r="5" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+<text x="46" y="601.0" font-size="14" font-weight="700" fill="#1f2328">Statistics</text>
+<text x="46" y="618.0" font-size="11.5" fill="#59636e">readability,</text>
+<text x="46" y="632.0" font-size="11.5" fill="#59636e">diversity, cohesion,</text>
+<text x="46" y="646.0" font-size="11.5" fill="#59636e">style; MCP servers</text>
+<circle cx="30" cy="884.0" r="5" fill="#ffffff" stroke="#8c959f" stroke-width="2"/>
+<text x="46" y="872.0" font-size="14" font-weight="700" fill="#1f2328">Applications</text>
+<text x="46" y="889.0" font-size="11.5" fill="#59636e">text adaptation with</text>
+<text x="46" y="903.0" font-size="11.5" fill="#59636e">LLMs</text>
 <path d="M306.0 130.0 L306.0 162.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
 <path d="M578.0 130.0 L578.0 162.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
-<path d="M850.0 130.0 L850.0 442.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
+<path d="M850.0 130.0 L850.0 162.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)" stroke-dasharray="5 4"/>
 <path d="M306.0 270.0 L306.0 302.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
 <path d="M578.0 270.0 L578.0 302.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
+<path d="M850.0 270.0 L850.0 302.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)" stroke-dasharray="5 4"/>
 <path d="M306.0 410.0 L306.0 442.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
 <path d="M578.0 410.0 L578.0 442.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
+<path d="M850.0 410.0 L850.0 442.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)" stroke-dasharray="5 4"/>
 <path d="M306.0 530.0 L306.0 556.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
 <path d="M578.0 530.0 L578.0 556.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
 <path d="M850.0 530.0 L850.0 556.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)" stroke-dasharray="5 4"/>
-<path d="M177 610.0 H169 V750.0 H176" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
-<path d="M177 610.0 H169 V868.0 H176" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
+<path d="M306.0 690.0 L306.0 664.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ext)"/>
+<path d="M578.0 690.0 L578.0 664.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ext)" stroke-dasharray="5 4"/>
+<path d="M850.0 690.0 L850.0 664.0" stroke="#8c959f" stroke-width="1.5" fill="none" marker-end="url(#ext)" stroke-dasharray="5 4"/>
 <rect x="178" y="44" width="800" height="84" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
 <svg x="194" y="56" width="85.5" height="26" viewBox="0 -100 3553 1080">
   
@@ -105,9 +108,14 @@
 </svg>
 <rect x="639.7" y="178" width="52.3" height="19" rx="9.5" fill="#ddf4ff"/><text x="665.9" y="191.5" font-size="11" font-weight="600" fill="#0969da" text-anchor="middle">v0.7.0</text>
 <rect x="594.2" y="178" width="39.5" height="19" rx="9.5" fill="#fff1e5"/><text x="614.0" y="191.5" font-size="11" font-weight="600" fill="#bc4c00" text-anchor="middle">Rust</text>
-<text x="466" y="222" font-size="12.5" fill="#1f2328">Spanish morphology: lemmas, POS and</text>
-<text x="466" y="238" font-size="12.5" fill="#1f2328">UD features</text>
+<text x="466" y="222" font-size="12.5" fill="#1f2328">Morphological analyzer: lemmas, POS</text>
+<text x="466" y="238" font-size="12.5" fill="#1f2328">and UD features</text>
 <path transform="translate(466 246) scale(0.75)" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z" fill="#59636e"/><text x="482" y="256" font-size="11.5" fill="#0969da">SergeyShk/esMorph</text>
+<rect x="722" y="164" width="256" height="104" rx="10" fill="#ffffff" stroke="#8c959f" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="738" y="195" font-size="19" font-weight="700" fill="#59636e">enMorph</text>
+<rect x="905.3" y="178" width="58.7" height="19" rx="9.5" fill="#fff8c5"/><text x="934.7" y="191.5" font-size="11" font-weight="600" fill="#9a6700" text-anchor="middle">planned</text>
+<text x="738" y="222" font-size="12.5" fill="#1f2328">Morphological analyzer: lemmas, POS</text>
+<text x="738" y="238" font-size="12.5" fill="#1f2328">and UD features</text>
 <rect x="178" y="304" width="256" height="104" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
 <svg x="194" y="316" width="93.1" height="25" viewBox="-20 -60 3872.0 1040">
   
@@ -151,9 +159,14 @@
 </svg>
 <rect x="639.7" y="318" width="52.3" height="19" rx="9.5" fill="#ddf4ff"/><text x="665.9" y="331.5" font-size="11" font-weight="600" fill="#0969da" text-anchor="middle">v0.2.0</text>
 <rect x="594.2" y="318" width="39.5" height="19" rx="9.5" fill="#fff1e5"/><text x="614.0" y="331.5" font-size="11" font-weight="600" fill="#bc4c00" text-anchor="middle">Rust</text>
-<text x="466" y="362" font-size="12.5" fill="#1f2328">Spanish dependency parser: UD heads</text>
-<text x="466" y="378" font-size="12.5" fill="#1f2328">and relations on top of esMorph</text>
+<text x="466" y="362" font-size="12.5" fill="#1f2328">Dependency parser: UD heads and</text>
+<text x="466" y="378" font-size="12.5" fill="#1f2328">relations on top of esMorph</text>
 <path transform="translate(466 386) scale(0.75)" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z" fill="#59636e"/><text x="482" y="396" font-size="11.5" fill="#0969da">SergeyShk/esSyntax</text>
+<rect x="722" y="304" width="256" height="104" rx="10" fill="#ffffff" stroke="#8c959f" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="738" y="335" font-size="19" font-weight="700" fill="#59636e">enSyntax</text>
+<rect x="905.3" y="318" width="58.7" height="19" rx="9.5" fill="#fff8c5"/><text x="934.7" y="331.5" font-size="11" font-weight="600" fill="#9a6700" text-anchor="middle">planned</text>
+<text x="738" y="362" font-size="12.5" fill="#1f2328">Dependency parser: UD heads and</text>
+<text x="738" y="378" font-size="12.5" fill="#1f2328">relations on top of enMorph</text>
 <rect x="178" y="444" width="800" height="84" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="194" y="475" font-size="19" font-weight="700" fill="#1f2328">anyTS</text>
 <rect x="911.7" y="458" width="52.3" height="19" rx="9.5" fill="#ddf4ff"/><text x="937.9" y="471.5" font-size="11" font-weight="600" fill="#0969da" text-anchor="middle">v0.7.3</text>
@@ -191,17 +204,17 @@
   <path fill="#c62828" d="M 2278.1 734.0 C 2234.4 734.0 2191.6 726.1 2149.8 710.4 C 2108.0 694.7 2070.3 670.9 2036.7 638.9 L 2114.7 543.1 C 2138.1 563.3 2164.6 579.0 2194.2 590.1 C 2223.9 601.2 2253.0 606.8 2281.4 606.8 C 2312.2 606.8 2335.2 601.2 2350.3 589.9 C 2365.5 578.7 2373.0 563.4 2373.0 543.9 C 2373.0 529.9 2369.1 518.8 2361.4 510.5 C 2353.6 502.1 2342.8 494.6 2328.8 488.0 C 2314.9 481.3 2298.3 474.1 2279.0 466.3 L 2194.3 431.0 C 2171.7 421.2 2150.3 408.5 2130.2 392.7 C 2110.1 377.0 2093.8 357.5 2081.4 334.4 C 2069.0 311.2 2062.8 283.9 2062.8 252.5 C 2062.8 216.2 2072.7 183.5 2092.6 154.3 C 2112.4 125.2 2139.8 101.9 2174.7 84.4 C 2209.5 67.0 2249.6 58.2 2295.0 58.2 C 2334.4 58.2 2372.4 65.2 2408.8 79.3 C 2445.2 93.3 2477.2 113.4 2504.6 139.5 L 2427.3 235.3 C 2405.6 219.2 2383.7 206.8 2361.4 198.3 C 2339.1 189.7 2317.0 185.5 2295.0 185.5 C 2269.8 185.5 2249.7 190.5 2234.5 200.6 C 2219.4 210.7 2211.8 225.1 2211.8 243.9 C 2211.8 257.0 2216.1 267.9 2224.6 276.6 C 2233.2 285.4 2245.1 293.0 2260.4 299.5 C 2275.7 306.0 2292.7 313.2 2311.3 321.0 L 2394.4 354.7 C 2421.4 365.5 2444.4 378.8 2463.6 394.7 C 2482.7 410.7 2497.5 429.8 2508.0 452.3 C 2518.4 474.7 2523.7 501.3 2523.7 532.0 C 2523.7 568.1 2514.1 601.5 2495.0 632.2 C 2475.8 662.9 2447.9 687.6 2411.1 706.1 C 2374.3 724.7 2330.0 734.0 2278.1 734.0 Z"/>
   <path fill="#ef5350" d="M 2718.0 490.7 C 2713.9 463.3 2715.5 438.7 2722.8 417.1 C 2730.1 395.4 2740.2 375.8 2753.3 358.2 C 2766.4 340.7 2780.0 324.4 2794.1 309.3 C 2808.1 294.3 2820.0 279.7 2829.7 265.5 C 2839.4 251.3 2844.2 236.7 2844.2 221.7 C 2844.2 208.0 2841.4 196.5 2835.8 187.1 C 2830.3 177.7 2822.3 170.6 2812.1 165.8 C 2801.8 161.0 2790.1 158.6 2777.0 158.6 C 2758.9 158.6 2742.7 162.9 2728.4 171.5 C 2714.0 180.1 2699.8 191.2 2685.8 204.9 L 2604.8 130.8 C 2628.6 104.0 2656.5 82.2 2688.7 65.3 C 2720.9 48.4 2756.5 40.0 2795.4 40.0 C 2831.3 40.0 2863.5 46.0 2892.2 58.0 C 2920.8 70.0 2943.5 88.8 2960.1 114.2 C 2976.7 139.6 2985.0 172.0 2985.0 211.4 C 2985.0 236.0 2980.0 257.7 2970.0 276.6 C 2960.1 295.5 2947.8 313.0 2933.1 329.0 C 2918.4 345.1 2904.1 361.1 2890.1 377.0 C 2876.2 392.9 2864.8 409.9 2856.1 428.0 C 2847.4 446.1 2844.2 467.0 2846.5 490.7 Z M 2782.1 734.0 C 2757.0 734.0 2735.9 725.0 2718.9 707.1 C 2701.9 689.2 2693.4 667.4 2693.4 641.6 C 2693.4 615.1 2701.9 593.0 2718.9 575.4 C 2735.9 557.7 2757.0 548.9 2782.1 548.9 C 2808.0 548.9 2829.2 557.7 2845.9 575.4 C 2862.5 593.0 2870.9 615.1 2870.9 641.6 C 2870.9 667.4 2862.5 689.2 2845.9 707.1 C 2829.2 725.0 2808.0 734.0 2782.1 734.0 Z"/>
 </svg>
-<rect x="633.3" y="572" width="58.7" height="19" rx="9.5" fill="#ddf4ff"/><text x="662.7" y="585.5" font-size="11" font-weight="600" fill="#0969da" text-anchor="middle">v0.11.0</text>
+<rect x="633.3" y="572" width="58.7" height="19" rx="9.5" fill="#ddf4ff"/><text x="662.7" y="585.5" font-size="11" font-weight="600" fill="#0969da" text-anchor="middle">v0.12.0</text>
 <text x="466" y="616" font-size="12.5" fill="#1f2328">Readability, diversity, cohesion,</text>
-<text x="466" y="632" font-size="12.5" fill="#1f2328">metre and rhyme metrics</text>
+<text x="466" y="632" font-size="12.5" fill="#1f2328">style and verse metrics</text>
 <path transform="translate(466 640) scale(0.75)" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z" fill="#59636e"/><text x="482" y="650" font-size="11.5" fill="#0969da">SergeyShk/esTS</text>
 <rect x="722" y="558" width="256" height="104" rx="10" fill="#ffffff" stroke="#8c959f" stroke-width="1.2" stroke-dasharray="6 4"/>
 <text x="738" y="589" font-size="19" font-weight="700" fill="#59636e">enTS</text>
 <rect x="905.3" y="572" width="58.7" height="19" rx="9.5" fill="#fff8c5"/><text x="934.7" y="585.5" font-size="11" font-weight="600" fill="#9a6700" text-anchor="middle">planned</text>
-<text x="738" y="616" font-size="12.5" fill="#1f2328">English text statistics on the</text>
-<text x="738" y="632" font-size="12.5" fill="#1f2328">anyTS core</text>
-<rect x="178" y="698" width="256" height="104" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
-<svg x="194" y="710" width="77.9" height="34" viewBox="17 -54 3177 1386">
+<text x="738" y="616" font-size="12.5" fill="#1f2328">Readability, diversity, cohesion,</text>
+<text x="738" y="632" font-size="12.5" fill="#1f2328">style and verse metrics</text>
+<rect x="178" y="692" width="256" height="104" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<svg x="194" y="704" width="77.9" height="34" viewBox="17 -54 3177 1386">
   
   <path fill="#64b5f6" d="M 1106.5 698.0 L 1106.9 700.8 L 1107.3 703.6 L 1107.7 706.4 L 1108.2 709.1 L 1108.6 711.8 L 1109.0 714.5 L 1109.4 717.2 L 1109.8 719.8 L 1110.2 722.4 L 1110.7 725.0 L 1111.1 727.6 L 1111.5 730.1 L 1111.9 732.6 L 1112.3 735.0 L 1112.7 737.5 L 1113.2 739.9 L 1113.6 742.3 L 1114.0 744.7 L 1114.4 747.0 L 1114.8 749.3 L 1115.2 751.6 L 1115.6 753.9 L 1116.1 756.1 L 1116.5 758.3 L 1116.9 760.5 L 1117.3 762.7 L 1117.7 764.8 L 1118.1 766.9 L 1118.6 769.0 L 1119.0 771.1 L 1119.4 773.1 L 1119.8 775.2 L 1120.2 777.1 L 1120.6 779.1 L 1121.0 781.1 L 1121.5 783.0 L 1121.9 784.9 L 1122.3 786.7 L 1122.7 788.6 L 1123.1 790.4 L 1123.5 792.2 L 1124.0 794.0 L 1124.4 795.7 L 1124.8 797.5 L 1125.2 799.2 L 1125.6 800.9 L 1126.0 802.5 L 1126.5 804.2 L 1219.5 804.2 L 1220.0 802.5 L 1220.4 800.9 L 1220.8 799.2 L 1221.2 797.5 L 1221.6 795.7 L 1222.0 794.0 L 1222.5 792.2 L 1222.9 790.4 L 1223.3 788.6 L 1223.7 786.7 L 1224.1 784.9 L 1224.5 783.0 L 1225.0 781.1 L 1225.4 779.1 L 1225.8 777.1 L 1226.2 775.2 L 1226.6 773.1 L 1227.0 771.1 L 1227.4 769.0 L 1227.9 766.9 L 1228.3 764.8 L 1228.7 762.7 L 1229.1 760.5 L 1229.5 758.3 L 1229.9 756.1 L 1230.4 753.9 L 1230.8 751.6 L 1231.2 749.3 L 1231.6 747.0 L 1232.0 744.7 L 1232.4 742.3 L 1232.8 739.9 L 1233.3 737.5 L 1233.7 735.0 L 1234.1 732.6 L 1234.5 730.1 L 1234.9 727.6 L 1235.3 725.0 L 1235.8 722.4 L 1236.2 719.8 L 1236.6 717.2 L 1237.0 714.5 L 1237.4 711.8 L 1237.8 709.1 L 1238.3 706.4 L 1238.7 703.6 L 1239.1 700.8 L 1239.5 698.0 Z"/>
   <path fill="#64b5f6" d="M 1163.6 740.5 L 1149.7 745.1 L 1136.1 749.8 L 1122.8 754.5 L 1109.8 759.2 L 1097.2 764.0 L 1084.9 768.8 L 1072.9 773.7 L 1061.2 778.6 L 1049.9 783.6 L 1038.8 788.6 L 1028.0 793.8 L 1017.4 799.0 L 1007.2 804.3 L 997.2 809.6 L 987.4 815.1 L 977.9 820.7 L 968.6 826.4 L 959.6 832.1 L 950.7 838.0 L 942.1 844.0 L 933.7 850.2 L 925.5 856.4 L 917.4 862.8 L 909.5 869.3 L 901.8 875.9 L 894.3 882.6 L 886.9 889.5 L 879.6 896.6 L 872.5 903.8 L 865.5 911.1 L 858.6 918.6 L 851.8 926.3 L 845.1 934.1 L 838.5 942.1 L 831.9 950.3 L 825.4 958.6 L 818.9 967.2 L 812.4 975.9 L 806.0 984.8 L 799.6 993.9 L 793.1 1003.3 L 786.7 1012.9 L 780.2 1022.6 L 773.7 1032.7 L 767.2 1042.9 L 760.5 1053.4 L 753.9 1064.2 L 747.1 1075.2 L 751.7 1078.3 L 759.5 1068.1 L 767.2 1058.1 L 774.9 1048.4 L 782.5 1039.0 L 790.0 1029.9 L 797.5 1021.0 L 804.9 1012.3 L 812.3 1003.9 L 819.6 995.8 L 826.9 987.9 L 834.2 980.2 L 841.5 972.7 L 848.8 965.5 L 856.1 958.5 L 863.4 951.7 L 870.8 945.1 L 878.2 938.7 L 885.6 932.6 L 893.1 926.6 L 900.6 920.8 L 908.3 915.2 L 916.0 909.7 L 923.8 904.4 L 931.7 899.3 L 939.7 894.3 L 947.9 889.5 L 956.1 884.8 L 964.6 880.3 L 973.2 875.9 L 981.9 871.6 L 990.9 867.4 L 1000.0 863.3 L 1009.3 859.3 L 1018.9 855.4 L 1028.7 851.5 L 1038.7 847.8 L 1049.0 844.1 L 1059.6 840.5 L 1070.4 837.0 L 1081.5 833.5 L 1092.9 830.1 L 1104.7 826.7 L 1116.7 823.4 L 1129.1 820.1 L 1141.9 816.8 L 1155.0 813.5 L 1168.4 810.3 L 1182.4 807.1 Z"/>
@@ -225,17 +238,27 @@
   <path fill="#64b5f6" d="M2862.8 682.95Q2846.3 695.05 2822.925 701.375Q2799.55 707.7 2774.8 707.7Q2741.8 707.7 2718.9750000000004 697.25Q2696.15 686.8 2681.8500000000004 667.825Q2667.55 648.85 2661.2250000000004 621.9000000000001Q2654.9 594.95 2654.9 562.5Q2654.9 492.65 2686.25 454.97499999999997Q2717.6 417.29999999999995 2777.55 417.29999999999995Q2807.8 417.29999999999995 2826.2250000000004 422.25Q2844.65 427.2 2859.5 434.9L2842.45 493.2Q2829.8 487.15 2817.425 483.84999999999997Q2805.05 480.54999999999995 2789.1 480.54999999999995Q2759.4 480.54999999999995 2744.0 500.075Q2728.6 519.6 2728.6 562.5Q2728.6 580.1 2732.45 594.95Q2736.3 609.8 2744.0 620.8Q2751.7 631.8 2764.075 638.125Q2776.45 644.45 2792.95 644.45Q2811.1 644.45 2823.75 639.7750000000001Q2836.4 635.1 2846.3 628.5Z"/>
   <path fill="#64b5f6" d="M2906.25 425.0H2958.5L2966.75 458.0H2968.9500000000003Q2983.25 437.09999999999997 3002.775 427.19999999999993Q3022.3 417.29999999999995 3050.35 417.29999999999995Q3102.05 417.29999999999995 3127.9 450.025Q3153.75 482.75 3153.75 555.35Q3153.75 590.55 3145.5 618.875Q3137.25 647.2 3121.025 667.0Q3104.8 686.8 3081.425 697.25Q3058.05 707.7 3027.8 707.7Q3010.75 707.7 2999.75 705.225Q2988.75 702.75 2977.75 697.25V810.0H2906.25ZM3028.9 477.79999999999995Q3008.0 477.79999999999995 2996.175 488.25Q2984.35 498.7 2977.75 519.6V634.0Q2985.4500000000003 640.05 2994.525 643.625Q3003.6 647.2 3018.4500000000003 647.2Q3049.25 647.2 3064.65 625.475Q3080.05 603.75 3080.05 553.7Q3080.05 517.4 3067.95 497.59999999999997Q3055.85 477.79999999999995 3028.9 477.79999999999995Z"/>
 </svg>
-<rect x="367.7" y="712" width="52.3" height="19" rx="9.5" fill="#ddf4ff"/><text x="393.9" y="725.5" font-size="11" font-weight="600" fill="#0969da" text-anchor="middle">v0.2.0</text>
-<text x="194" y="756" font-size="12.5" fill="#1f2328">MCP server: ruTS statistics as</text>
-<text x="194" y="772" font-size="12.5" fill="#1f2328">tools for LLM agents</text>
-<path transform="translate(194 780) scale(0.75)" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z" fill="#59636e"/><text x="210" y="790" font-size="11.5" fill="#0969da">SergeyShk/ruTS-mcp</text>
-<rect x="178" y="816" width="256" height="104" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="194" y="847" font-size="19" font-weight="700" fill="#1f2328">ruTS-adapt</text>
-<rect x="367.7" y="830" width="52.3" height="19" rx="9.5" fill="#ddf4ff"/><text x="393.9" y="843.5" font-size="11" font-weight="600" fill="#0969da" text-anchor="middle">v0.1.4</text>
-<text x="194" y="874" font-size="12.5" fill="#1f2328">Adapts Russian text to a reader&#x27;s</text>
-<text x="194" y="890" font-size="12.5" fill="#1f2328">level with LangGraph and ruTS</text>
-<path transform="translate(194 898) scale(0.75)" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z" fill="#59636e"/><text x="210" y="908" font-size="11.5" fill="#0969da">SergeyShk/ruTS-adapt</text>
-<rect x="24" y="948" width="26" height="16" rx="4" fill="#f6f8fa" stroke="#d0d7de"/><text x="58" y="960" font-size="12" fill="#59636e">released: version and repository</text><rect x="276" y="948" width="26" height="16" rx="4" fill="none" stroke="#8c959f" stroke-dasharray="4 3"/><text x="310" y="960" font-size="12" fill="#59636e">planned: what it will replace</text>
-<rect x="520.5" y="946" width="39.5" height="19" rx="9.5" fill="#fff1e5"/><text x="540.2" y="959.5" font-size="11" font-weight="600" fill="#bc4c00" text-anchor="middle">Rust</text>
-<text x="568" y="960" font-size="12" fill="#59636e">Rust core with Python API</text>
+<rect x="367.7" y="706" width="52.3" height="19" rx="9.5" fill="#ddf4ff"/><text x="393.9" y="719.5" font-size="11" font-weight="600" fill="#0969da" text-anchor="middle">v0.2.0</text>
+<text x="194" y="750" font-size="12.5" fill="#1f2328">MCP server: ruTS statistics as</text>
+<text x="194" y="766" font-size="12.5" fill="#1f2328">tools for LLM agents</text>
+<path transform="translate(194 774) scale(0.75)" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z" fill="#59636e"/><text x="210" y="784" font-size="11.5" fill="#0969da">SergeyShk/ruTS-mcp</text>
+<rect x="450" y="692" width="256" height="104" rx="10" fill="#ffffff" stroke="#8c959f" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="466" y="723" font-size="19" font-weight="700" fill="#59636e">esTS-mcp</text>
+<rect x="633.3" y="706" width="58.7" height="19" rx="9.5" fill="#fff8c5"/><text x="662.7" y="719.5" font-size="11" font-weight="600" fill="#9a6700" text-anchor="middle">planned</text>
+<text x="466" y="750" font-size="12.5" fill="#1f2328">MCP server: esTS statistics as</text>
+<text x="466" y="766" font-size="12.5" fill="#1f2328">tools for LLM agents</text>
+<rect x="722" y="692" width="256" height="104" rx="10" fill="#ffffff" stroke="#8c959f" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="738" y="723" font-size="19" font-weight="700" fill="#59636e">enTS-mcp</text>
+<rect x="905.3" y="706" width="58.7" height="19" rx="9.5" fill="#fff8c5"/><text x="934.7" y="719.5" font-size="11" font-weight="600" fill="#9a6700" text-anchor="middle">planned</text>
+<text x="738" y="750" font-size="12.5" fill="#1f2328">MCP server: enTS statistics as</text>
+<text x="738" y="766" font-size="12.5" fill="#1f2328">tools for LLM agents</text>
+<rect x="178" y="832" width="256" height="104" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="194" y="863" font-size="19" font-weight="700" fill="#1f2328">ruTS-adapt</text>
+<rect x="367.7" y="846" width="52.3" height="19" rx="9.5" fill="#ddf4ff"/><text x="393.9" y="859.5" font-size="11" font-weight="600" fill="#0969da" text-anchor="middle">v0.1.4</text>
+<text x="194" y="890" font-size="12.5" fill="#1f2328">Adapts Russian text to a reader&#x27;s</text>
+<text x="194" y="906" font-size="12.5" fill="#1f2328">level with LangGraph and ruTS</text>
+<path transform="translate(194 914) scale(0.75)" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z" fill="#59636e"/><text x="210" y="924" font-size="11.5" fill="#0969da">SergeyShk/ruTS-adapt</text>
+<rect x="24" y="964" width="26" height="16" rx="4" fill="#f6f8fa" stroke="#d0d7de"/><text x="58" y="976" font-size="12" fill="#59636e">released: version and repository</text><rect x="276" y="964" width="26" height="16" rx="4" fill="none" stroke="#8c959f" stroke-dasharray="4 3"/><text x="310" y="976" font-size="12" fill="#59636e">planned</text>
+<rect x="400.5" y="962" width="39.5" height="19" rx="9.5" fill="#fff1e5"/><text x="420.2" y="975.5" font-size="11" font-weight="600" fill="#bc4c00" text-anchor="middle">Rust</text>
+<text x="448" y="976" font-size="12" fill="#59636e">Rust core with Python API</text>
 </svg>
