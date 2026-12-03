@@ -179,7 +179,10 @@ LIBS = [
     {
         "id": "ests-mcp",
         "name": "esTS-mcp",
-        "planned": True,
+        "repo": "esTS-mcp",
+        "pypi": "ests-mcp",
+        "logo": "ests-mcp.svg",
+        "logo_h": 30,
         "row": 3,
         "sub": 2,
         "col": 1,
