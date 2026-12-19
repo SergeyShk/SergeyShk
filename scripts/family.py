@@ -158,7 +158,10 @@ LIBS = [
     {
         "id": "ents",
         "name": "enTS",
-        "planned": True,
+        "repo": "enTS",
+        "pypi": "pyents",
+        "logo": "ents.svg",
+        "logo_h": 24,
         "row": 3,
         "sub": 1,
         "col": 2,
