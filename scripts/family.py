@@ -202,7 +202,10 @@ LIBS = [
     {
         "id": "ents-mcp",
         "name": "enTS-mcp",
-        "planned": True,
+        "repo": "enTS-mcp",
+        "pypi": "ents-mcp",
+        "logo": "ents-mcp.svg",
+        "logo_h": 34,
         "row": 3,
         "sub": 2,
         "col": 2,
@@ -440,13 +443,17 @@ def render(versions, logos):
     out.append(
         f'<rect x="24" y="{ly - 12}" width="26" height="16" rx="4" fill="{C["card"]}" stroke="{C["border"]}"/>'
         f'<text x="58" y="{ly}" font-size="12" fill="{C["muted"]}">released: version and repository</text>'
-        f'<rect x="276" y="{ly - 12}" width="26" height="16" rx="4" fill="none" stroke="{C["planned"]}" '
-        f'stroke-dasharray="4 3"/>'
-        f'<text x="310" y="{ly}" font-size="12" fill="{C["muted"]}">planned</text>'
     )
-    svg, _ = pill("Rust", 440, ly - 14, C["rust_bg"], C["rust_fg"])
+    if planned:
+        out.append(
+            f'<rect x="276" y="{ly - 12}" width="26" height="16" rx="4" fill="none" stroke="{C["planned"]}" '
+            f'stroke-dasharray="4 3"/>'
+            f'<text x="310" y="{ly}" font-size="12" fill="{C["muted"]}">planned</text>'
+        )
+    rust = 440 if planned else 315
+    svg, _ = pill("Rust", rust, ly - 14, C["rust_bg"], C["rust_fg"])
     out.append(svg)
-    out.append(f'<text x="448" y="{ly}" font-size="12" fill="{C["muted"]}">Rust core with Python API</text>')
+    out.append(f'<text x="{rust + 8}" y="{ly}" font-size="12" fill="{C["muted"]}">Rust core with Python API</text>')
     out.append("</svg>\n")
     return "\n".join(out)
 
